@@ -67,12 +67,16 @@ function openOnKeepa(tab, rawLinkUrl, fallbackText) {
 
   if (!destinationUrl) return;
 
+  const isAndroid = /Android/i.test(navigator.userAgent);
   const createProps = { url: destinationUrl };
-  if (tab && typeof tab.index === "number" && tab.index >= 0) {
-    createProps.index = tab.index + 1;
-  }
-  if (tab && typeof tab.id === "number" && tab.id !== browser.tabs.TAB_ID_NONE) {
-    createProps.openerTabId = tab.id;
+
+  if (!isAndroid) {
+    if (tab && typeof tab.index === "number" && tab.index >= 0) {
+      createProps.index = tab.index + 1;
+    }
+    if (tab && typeof tab.id === "number" && tab.id !== browser.tabs.TAB_ID_NONE) {
+      createProps.openerTabId = tab.id;
+    }
   }
 
   browser.tabs.create(createProps);
