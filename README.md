@@ -4,6 +4,12 @@
 <p>A lightweight extension for Firefox and Firefox for Android that adds a context menu option and a toolbar button to Amazon product pages and links, allowing you to instantly view a product's price history chart on <a href="https://keepa.com">Keepa</a>.</p>
 
 <p>
+<a href="https://addons.mozilla.org/firefox/addon/watch-on-keepa/">
+  <img src="https://img.shields.io/badge/Get%20it%20on-Firefox%20Add--ons-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Get it on Firefox Add-ons">
+</a>
+</p>
+
+<p>
 <img src="https://img.shields.io/badge/Firefox-140%2B-orange?logo=firefoxbrowser&logoColor=white" alt="Firefox 140+">
 <img src="https://img.shields.io/badge/Firefox%20for%20Android-142%2B-orange?logo=firefoxbrowser&logoColor=white" alt="Firefox for Android 142+">
 <img src="https://img.shields.io/badge/Manifest-V2-blue" alt="Manifest V2">
@@ -31,14 +37,19 @@
 | Product Page Context Menu | Direct Link Context Menu | Instant Keepa Price History |
 | :---: | :---: | :---: |
 | ![Product Context Menu](docs/context-menu.png) | ![Link Context Menu](docs/link-context-menu.png) | ![Keepa Chart](docs/keepa-result.png) |
+## Installation
 
-## Installation (Temporary / Development)
+### Official Release (Recommended)
+Install the extension directly from **[Firefox Browser Add-ons](https://addons.mozilla.org/firefox/addon/watch-on-keepa/)** (compatible with both Desktop Firefox and Firefox for Android).
 
+### Temporary / Development Build
 1. Clone or download this repository to your local machine.
 2. Open Firefox and navigate to `about:debugging`.
 3. Click **This Firefox** in the left sidebar.
 4. Click **Load Temporary Add-on...**.
 5. Select the `manifest.json` file inside the `watch-on-keepa` folder.
+
+
 
 ## Usage
 
