@@ -1,5 +1,5 @@
-// Copyright (c) 2026 NeKuNeKo. All Rights Reserved.
-// Unauthorized copying, modification, or distribution is strictly prohibited.
+// SPDX-License-Identifier: MIT
+// Copyright (c) 2026 NeKuNeKo
 //
 // DISCLAIMER: This is an independent, unofficial extension and is not affiliated with,
 // endorsed by, or connected to Keepa (keepa.com) or Amazon. "Keepa" and "Amazon" are
@@ -21,9 +21,11 @@ const keepaDomains = {
   "nl": 14
 };
 
-const amazonPatterns = Object.keys(keepaDomains).map(
-  (tld) => "*://*.amazon." + tld + "/*"
-);
+const amazonPatterns = Object.keys(keepaDomains).flatMap((tld) => [
+  `*://*.amazon.${tld}/*`,
+  `*://amazon.${tld}/*`
+]);
+
 
 function extractASIN(urlStr) {
   if (!urlStr) return null;
@@ -82,7 +84,7 @@ function openOnKeepa(tab, rawLinkUrl, fallbackText) {
   browser.tabs.create(createProps);
 }
 
-browser.runtime.onInstalled.addListener(() => {
+function createMenu() {
   if (!browser.contextMenus) return;
 
   browser.contextMenus.removeAll().then(() => {
@@ -97,7 +99,10 @@ browser.runtime.onInstalled.addListener(() => {
       documentUrlPatterns: amazonPatterns
     });
   });
-});
+}
+
+browser.runtime.onInstalled.addListener(createMenu);
+browser.runtime.onStartup.addListener(createMenu);
 
 if (browser.contextMenus) {
   browser.contextMenus.onClicked.addListener((info, tab) => {

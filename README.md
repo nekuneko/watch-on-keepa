@@ -4,16 +4,10 @@
 <p>A lightweight extension for Firefox and Firefox for Android that adds a context menu option and a toolbar button to Amazon product pages and links, allowing you to instantly view a product's price history chart on <a href="https://keepa.com">Keepa</a>.</p>
 
 <p>
-<a href="https://addons.mozilla.org/firefox/addon/watch-on-keepa/">
-  <img src="https://img.shields.io/badge/Get%20it%20on-Firefox%20Add--ons-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white" alt="Get it on Firefox Add-ons">
-</a>
-</p>
-
-<p>
 <img src="https://img.shields.io/badge/Firefox-140%2B-orange?logo=firefoxbrowser&logoColor=white" alt="Firefox 140+">
 <img src="https://img.shields.io/badge/Firefox%20for%20Android-142%2B-orange?logo=firefoxbrowser&logoColor=white" alt="Firefox for Android 142+">
 <img src="https://img.shields.io/badge/Manifest-V2-blue" alt="Manifest V2">
-<img src="https://img.shields.io/badge/License-All%20Rights%20Reserved-red" alt="License: All Rights Reserved">
+<img src="https://img.shields.io/badge/License-MIT-green" alt="License: MIT">
 </p>
 </div>
 
@@ -37,18 +31,22 @@
 | Product Page Context Menu | Direct Link Context Menu | Instant Keepa Price History |
 | :---: | :---: | :---: |
 | ![Product Context Menu](docs/context-menu.png) | ![Link Context Menu](docs/link-context-menu.png) | ![Keepa Chart](docs/keepa-result.png) |
+
 ## Installation
 
-### Official Release (Recommended)
-Install the extension directly from **[Firefox Browser Add-ons](https://addons.mozilla.org/firefox/addon/watch-on-keepa/)** (compatible with both Desktop Firefox and Firefox for Android).
+### Option 1: Firefox Add-ons Store (Recommended)
+Install the signed extension directly from **[Mozilla Add-ons (AMO)](https://addons.mozilla.org/en-US/firefox/addon/watch-on-keepa/)** *(works on both Desktop Firefox and Firefox for Android)*.
 
-### Temporary / Development Build
+### Option 2: Download from GitHub Releases
+1. Go to the **[Releases](https://github.com/nekuneko/watch-on-keepa/releases)** page of this repository.
+2. Download the latest `watch-on-keepa-vX.X.X.zip` package.
+3. Load it in Firefox via `about:debugging` -> **This Firefox** -> **Load Temporary Add-on...** (or install it permanently in Firefox Developer Edition / Nightly / ESR with `xpinstall.signatures.required` set to `false`).
+
+### Option 3: Local / Development
 1. Clone or download this repository to your local machine.
 2. Open Firefox and navigate to `about:debugging`.
 3. Click **This Firefox** in the left sidebar.
-4. Click **Load Temporary Add-on...**.
-5. Select the `manifest.json` file inside the `watch-on-keepa` folder.
-
+4. Click **Load Temporary Add-on...** and select the `manifest.json` file.
 
 
 ## Usage
@@ -65,6 +63,4 @@ All product names, logos, trademarks, and registered trademarks—including **Ke
 
 ## License
 
-Copyright © 2026 NeKuNeKo. **All Rights Reserved.**
-
-This source code is made visible for reference only. Copying, modifying, distributing, or using this software commercially without explicit written permission from the author is strictly prohibited.
+This project is licensed under the **MIT License** — see the [LICENSE](LICENSE) file for details.
